@@ -1,16 +1,20 @@
-## Hi there 👋
+# Morning, I'm LeoPace17590 🎨
 
-<!--
-**LeoPace17590/LeoPace17590** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer. Creating with code.
 
-Here are some ideas to get you started:
+I'm a iOS developer. Runs on caffeine and curiosity. Writing from Los Angeles United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 💬 Ask me about side projects
+- 📍 Based in Los Angeles United States
+- 🔭 Currently building my dotfiles
+
+## Daily drivers
+
+- TypeScript & Node.js, Go & PostgreSQL, Swift & iOS, Lua, Swift, SQL & PostgreSQL, Java
+
+## When I'm not coding
+
+- Loves sci-fi movies and self-hosting
+- Weekends are for side projects and long walks
